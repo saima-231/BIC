@@ -16,6 +16,7 @@ Python solutions to bioinformatics problems from [Rosalind](https://rosalind.inf
 - Hamming Distance
 - Approximate Pattern Matching
 - Clump Finding
+-also chapter 2 and 3
 
 ## Problem Solutions
 
